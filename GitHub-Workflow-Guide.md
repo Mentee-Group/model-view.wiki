@@ -61,6 +61,13 @@ Submit it.
 
 # Helpful VSCode Tips
 
+* Use the Source Control panel (left sidebar) to commit and push without the command line.
+
+* Install the GitHub Pull Requests and Issues extension for reviewing/creating PRs directly inside VSCode.
+
+* Use .env and .gitignore to avoid committing secrets and config files.
+
+
 # Cleaning Up
 
 
