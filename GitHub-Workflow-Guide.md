@@ -30,6 +30,20 @@ Example:
 
 ## 3. Making Changes in VSCode
 
+1. Open VSCode in the repo folder:
+
+`cd model-view`
+
+2. Make sure you are on the proper branch.
+
+3. Make your changes in the appropriate files.
+
+4. After making changes, stage and commit:
+
+`git add .`
+
+`git commit -m "Short comment explaining change"`
+
 ## 4. Push Your Changes to GitHub
 
 ## 5. Open a Pull Request (PR)
