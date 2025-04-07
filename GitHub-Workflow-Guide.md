@@ -1,6 +1,6 @@
 # Common Tasks
 
-## 1. Set Up Your Tools
+## 1. Set Up Your Development Tools
 
 Install:
 
@@ -17,6 +17,16 @@ Clone the Repository:
 `cd model-view`
 
 ## 2. Creating a New Branch
+
+Always create a branch for your feature/fix so your work is isolated.
+
+Format:
+
+`git checkout -b feature/short-description`
+
+Example:
+
+`git checkout -b feature/upload-datasets`
 
 ## 3. Making Changes in VSCode
 
