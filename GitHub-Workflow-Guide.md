@@ -1,6 +1,6 @@
 # Common Tasks
 
-## 1. Set Up Development Tools
+## 1. Set Up Version Control Tools
 
 Install:
 
