@@ -2,6 +2,20 @@
 
 ## 1. Set Up Your Tools
 
+Install:
+
+[Git](https://git-scm.com/)
+
+[VSCode](https://code.visualstudio.com/)
+
+[GitHub CLI (optional but useful)](https://cli.github.com/)
+
+Clone the Repository:
+
+`git clone https://github.com/Mentee-Group/model-view.git`
+
+`cd model-view`
+
 ## 2. Creating a New Branch
 
 ## 3. Making Changes in VSCode
