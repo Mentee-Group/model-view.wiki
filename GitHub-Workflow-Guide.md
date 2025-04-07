@@ -1,6 +1,6 @@
 # Common Tasks
 
-## 1. Set Up Your Development Tools
+## 1. Set Up Development Tools
 
 Install:
 
