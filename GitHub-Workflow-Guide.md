@@ -48,6 +48,14 @@ Example:
 
 ## 5. Open a Pull Request (PR)
 
+Once pushed, go to the [GitHub repo](https://github.com/Mentee-Group/model-view) and you'll see a “Compare & pull request” button. Click it and:
+
+Give your PR a title and brief description.
+
+Mention the issue number being fixed.
+
+Submit it.
+
 ## 6. Keep Your Branch Updated
 
 
