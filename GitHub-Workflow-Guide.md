@@ -45,15 +45,15 @@ Possible Conventions:
 
 ## 3. Making Changes in VSCode
 
-1. Open VSCode in the repo folder:
+Open VSCode in the repo folder:
 
 `cd model-view`
 
-2. Make sure you are on the proper branch.
+Make sure you are on the proper branch.
 
-3. Make your changes in the appropriate files.
+Make your changes in the appropriate files.
 
-4. After making changes, stage and commit:
+After making changes, stage and commit:
 
 `git add .`
 
