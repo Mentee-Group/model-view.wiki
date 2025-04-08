@@ -12,9 +12,10 @@ Install:
 
 Clone the Repository:
 
-`git clone https://github.com/Mentee-Group/model-view.git`
-
-`cd model-view`
+```
+git clone https://github.com/Mentee-Group/model-view.git
+cd model-view
+```
 
 ## 2. Creating a New Branch
 
@@ -55,9 +56,10 @@ Make your changes in the appropriate files.
 
 After making changes, stage and commit:
 
-`git add .`
-
-`git commit -m "Short comment explaining change"`
+```
+git add .
+git commit -m "Short comment explaining change"
+```
 
 ## 4. Push Your Changes to GitHub
 
