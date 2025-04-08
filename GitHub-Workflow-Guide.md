@@ -30,7 +30,7 @@ Example:
 
 `git checkout -b feature/issue-121`
 
-The "feature/" in feature/some-name is part of a branch naming convention. It helps keep the branches organized and meaningful, especially as the project grows or multiple people contribute. GitHub and most tools will show this nested under a feature "folder" in the branch list — purely for organizational purposes.
+The "feature/" in feature/some-name is part of a branch naming convention. It helps keep the branches organized and meaningful, especially as the project grows or multiple people contribute. GitHub and most tools will show this nested under a feature "folder" in the branch list — purely for organizational purposes. The "some-name" is a short identifier. A small description or an issue number/ID is common.
 
 Possible Conventions:
 
