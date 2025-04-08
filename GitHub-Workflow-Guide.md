@@ -32,16 +32,14 @@ The "feature/" in feature/some-name is part of a branch naming convention. It he
 
 Possible Conventions:
 
+| Prefix        | Purpose                                    |
+| ------------- | ------------------------------------------ |
+| `feature/`    | For new features being developed           |
+| `bugfix/`     | For fixing bugs                            |
+| `hotfix/`     | For urgent fixes that go directly to main  |
+| `maintenance/`| For maintenance (docs, refactoring, etc.)  |
+| `experiment/` | For experimental or spike work             |
 
-`feature/`	For new features being developed
-
-`bugfix/`	For fixing bugs
-
-`hotfix/`	For urgent fixes that go directly to main
-
-`maintenance/`	For maintenance (docs, refactoring, etc.)
-
-`experiment/`	For experimental or spike work
 
 ## 3. Making Changes in VSCode
 
