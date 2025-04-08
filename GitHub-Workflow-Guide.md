@@ -22,11 +22,26 @@ Always create a branch for your feature/fix so your work is isolated.
 
 Format:
 
-`git checkout -b feature/short-description`
+`git checkout -b feature/some-name`
 
 Example:
 
 `git checkout -b feature/upload-datasets`
+
+The "feature/" in feature/some-name is part of a branch naming convention. It helps keep the branches organized and meaningful, especially as the project grows or multiple people contribute. GitHub and most tools will show this nested under a feature "folder" in the branch list — purely for organizational purposes.
+
+Possible Conventions:
+
+
+`feature/`	For new features being developed
+
+`bugfix/`	For fixing bugs
+
+`hotfix/`	For urgent fixes that go directly to main
+
+`maintenance/`	For maintenance (docs, refactoring, etc.)
+
+`experiment/`	For experimental or spike work
 
 ## 3. Making Changes in VSCode
 
@@ -45,6 +60,15 @@ Example:
 `git commit -m "Short comment explaining change"`
 
 ## 4. Push Your Changes to GitHub
+
+If You’re Pushing a New Branch for the first time you’ll need to set the upstream tracking like this:
+
+`git push -u origin feature/your-branch-name`
+
+The -u (or --set-upstream) tells Git to remember that your local branch is linked to origin/feature/your-branch-name. After that, you can simply do:
+
+`git push`
+
 
 ## 5. Open a Pull Request (PR)
 
