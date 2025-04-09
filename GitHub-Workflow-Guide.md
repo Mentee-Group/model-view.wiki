@@ -96,4 +96,13 @@ Submit it.
 
 # Cleaning Up
 
+After a branc has been merged, navigate to the repository's pull requests, find the merged pull request, and then click the trashcan icon to delete the branch. 
 
+As an alternative, using the git commmand line:
+
+```
+git branch -d feature/some-name
+git push origin --delete <branch_name>
+```
+
+This ensures the branch is deleted both locally and from the repository in Github.
