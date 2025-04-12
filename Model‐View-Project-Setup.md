@@ -60,6 +60,10 @@ export default defineConfig({
 })
 ```
 
+Add an `@import` to your CSS file that imports Tailwind CSS (index.css).
+
+`@import "tailwindcss";`
+
 ## Create the Backend Python App
 
 # Project Structure
