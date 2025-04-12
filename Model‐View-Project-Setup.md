@@ -37,6 +37,29 @@ pnpm install
 
 ## Add Tailwind
 
+Tailwind CSS installation steps (from the [official guide](https://tailwindcss.com/docs/guides/vite)):
+
+`npm install tailwindcss @tailwindcss/vite`
+
+In vite.config.ts:
+
+```
+import { defineConfig } from 'vite'
+import path from "path"
+import react from '@vitejs/plugin-react-swc'
+import tailwindcss from '@tailwindcss/vite'
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+})
+```
+
 ## Create the Backend Python App
 
 # Project Structure
