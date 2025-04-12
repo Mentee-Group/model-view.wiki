@@ -66,6 +66,28 @@ Add an `@import` to your CSS file that imports Tailwind CSS (index.css).
 
 ## Create the Backend Python App
 
+Use pip (Python's package manager) to install Flask:
+
+`pip install flask`
+
+Create `app.py` for Python Flask entrypoint:
+
+```
+from flask import Flask, jsonify
+
+app = Flask(__name__)
+
+# Example route
+@app.route('/api/health', methods=['GET'])
+def health():
+    return jsonify(message="Healthy!")
+
+if __name__ == '__main__':
+    app.run(debug=True)
+```
+
+
+
 # Project Structure
 
 ```
