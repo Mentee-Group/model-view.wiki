@@ -42,7 +42,6 @@ Focuses on establishing the foundational application infrastructure, implementin
 
 ### User Interface
 
-* Simple and clean UI for:
 * Signing up / logging in.
 * Uploading datasets.
 * Viewing existing datasets and problem statements.
