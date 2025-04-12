@@ -8,8 +8,8 @@
 | **Vite**     | Modern frontend build tool for fast development and optimized builds.                                            | npm install         |
 | **React**    | JavaScript library for building interactive user interfaces.                                                     | npm install         |
 | **Tailwind CSS** | Utility-first CSS framework for quickly building custom designs.                                             | npm install         |
-| **Python**       | High-level, general-purpose programming language known.                                                      | [Python](https://www.python.org/downloads/)          |
-| **Flask**        | Python web framework essential for building web applications.                                          | pip install         |
+| **Python**       | High-level, general-purpose programming language.                                                            | [Python](https://www.python.org/downloads/)          |
+| **Flask**        | Python web framework essential for building web applications.                                                | pip install         |
 
 # Project Creation
 
