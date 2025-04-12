@@ -34,10 +34,10 @@ model-view/
 ├── .gitignore
 ```
 
-Separation of concerns: UI and backend stay isolated but are still under the same umbrella.
-Ease of use: Only need to clone one repo.
-Shared issues/project boards: Keep tracking features and bugs in one place.
-Simpler deployment setup (at least early on).
+* Separation of concerns: UI and backend stay isolated but are still under the same umbrella.
+* Ease of use: Only need to clone one repo.
+* Shared issues/project boards: Keep tracking features and bugs in one place.
+* Simpler deployment setup (at least early on).
 
 
 # Running Project
