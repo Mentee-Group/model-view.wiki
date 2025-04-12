@@ -6,11 +6,11 @@ Model-View is a collaborative platform where users can upload datasets paired wi
 
 | Phase   | Name                                | Description                                                                 |
 |:--------|:------------------------------------|:----------------------------------------------------------------------------|
-| Phase 1 | Foundation & Basic Upload System    | Set up core app structure, authentication, dataset upload, and basic UI.   |
-| Phase 2 | Model Submission & Evaluation       | Allow users to submit models and evaluate them against uploaded datasets.   |
-| Phase 3 | Leaderboards, Profiles, and Feedback| Implement leaderboards, user profiles, and a feedback system for solutions. |
-| Phase 4 | Advanced Analytics & Visualizations | Add data visualizations, analytics dashboards, and model matchmaking.       |
-| Phase 5 | Community Features & API Integrations| Build in social features (comments, follows) and external API integrations. |
+| 1 | Foundation & Basic Upload System          | Set up core app structure, authentication, dataset upload, and basic UI.    |
+| 2 | Model Submission & Evaluation             | Allow users to submit models and evaluate them against uploaded datasets.   |
+| 3 | Leaderboards, Profiles, and Feedback      | Implement leaderboards, user profiles, and a feedback system for solutions. |
+| 4 | Advanced Analytics & Visualizations       | Add data visualizations, analytics dashboards, and model matchmaking.       |
+| 5 | Community Features & API Integrations     | Build in social features (comments, follows) and external API integrations. |
 
 
 # Phase 1 
