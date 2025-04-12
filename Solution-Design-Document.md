@@ -50,6 +50,9 @@ Focuses on establishing the foundational application infrastructure, implementin
 
 This phase will focus on establishing the foundational components of the platform — setting up the frontend and backend environments, enabling basic authentication, and creating a working upload system for datasets.
 
+![Untitled](https://github.com/user-attachments/assets/5c4c0b65-73f1-4b7e-9563-b87bf2de7890)
+
+
 ### Tech Stack
 
 Frontend: React (with Vite for build tooling), Tailwind CSS for styling
