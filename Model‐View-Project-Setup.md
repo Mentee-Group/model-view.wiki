@@ -11,6 +11,7 @@
 | **Python**       | High-level, general-purpose programming language.                                                            | [Python](https://www.python.org/downloads/)          |
 | **Flask**        | Python web framework essential for building web applications.                                                | pip install         |
 | **SQLite**      | File-based relational database which does not require a separate database server.                            | [SQLite](https://sqlite.org/)         |
+| **DBeaver**        | Interface to interact with SQLite.                                                                        | [DBeaver](https://dbeaver.io/download/)         |
 
 # Project Creation
 
