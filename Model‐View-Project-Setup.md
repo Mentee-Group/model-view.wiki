@@ -15,4 +15,29 @@
 
 # Project Structure
 
+```
+model-view/
+├── frontend/             # React app (Vite + Tailwind)
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   └── ...vite and typescript config files
+├── backend/              # Python Flask app
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── routes.py
+│   │   └── ...
+│   ├── requirements.txt
+│   └── run.py
+├── README.md
+├── .gitignore
+```
+
+Separation of concerns: UI and backend stay isolated but are still under the same umbrella.
+Ease of use: Only need to clone one repo.
+Shared issues/project boards: Keep tracking features and bugs in one place.
+Simpler deployment setup (at least early on).
+
+
 # Running Project
