@@ -27,3 +27,22 @@ Focuses on establishing the foundational application infrastructure, implementin
 
 ## Key Functional Requirements
 
+### User Authentication
+
+* Sign-up and login functionality.
+* Password management and session handling.
+* Integration with Firebase Authentication (supports email/password login, with future expansion to OAuth options like Google).
+
+### Dataset Upload
+
+* Upload CSV or JSON files.
+* Provide metadata: dataset name and problem description.
+* Store uploaded files locally (initially) with metadata saved in a lightweight database or JSON store.
+* List uploaded datasets on a dashboard.
+
+### User Interface
+
+* Simple and clean UI for:
+* Signing up / logging in.
+* Uploading datasets.
+* Viewing existing datasets and problem statements.
