@@ -1,4 +1,4 @@
-# Welcome to the Model-View wiki!
+# Welcome!
 
 Model-View is a collaborative platform where users can upload datasets along with real-world challenges, and others can try to solve them using predictive models.
 
