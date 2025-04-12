@@ -2,6 +2,8 @@
 
 Model-View is a collaborative platform where users can upload datasets paired with real-world challenges, and others can attempt to solve them through predictive models. The project will be built iteratively in multiple phases, gradually expanding functionality as we go. This document outlines the solution design for the various phases.
 
+A Minimum Viable Product (MVP) is Phase 1 and Phase 2.
+
 # Project Phasing
 
 | Phase   | Name                                | Description                                                                 |
