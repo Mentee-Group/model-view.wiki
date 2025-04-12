@@ -11,7 +11,7 @@ As the project grows, we'll continue to add new features and expand the experien
 
 # Supported Flows
 
-Model-View is designed to support a number of interactive, hands-on workflows. Below are some of the core flows the platform will support as we build:
+Model-View is designed to support a number of interactive, hands-on workflows. Below are some of the core user flows the platform will support as we build:
 
 **Dataset & Challenge Submission**
 
