@@ -21,9 +21,9 @@ Run:
 
 Prompts:
 
-Project name: (e.g. model-view-frontend)
+Project name: model-view-frontend
 
-Framework: Select React
+Framework: React
 
 Variant: TypeScript
 
