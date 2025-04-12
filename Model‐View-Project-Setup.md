@@ -9,7 +9,7 @@
 | **React**    | JavaScript library for building interactive user interfaces.                                                     | npm install         |
 | **Tailwind CSS** | Utility-first CSS framework for quickly building custom designs.                                             | npm install         |
 | **Python**       | High-level, general-purpose programming language known.                                                      | [Python](https://www.python.org/downloads/)          |
-| **Flask**        | Python web framework essential tools for building web applications.                                          | pip install         |
+| **Flask**        | Python web framework essential for building web applications.                                          | pip install         |
 
 # Project Creation
 
