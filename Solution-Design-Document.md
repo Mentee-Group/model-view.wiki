@@ -4,8 +4,6 @@ Model-View is a collaborative platform where users can upload datasets paired wi
 
 # Project Phasing
 
-## 📊 Project Phasing
-
 | Phase   | Name                                | Description                                                                 |
 |:--------|:------------------------------------|:----------------------------------------------------------------------------|
 | Phase 1 | Foundation & Basic Upload System    | Set up core app structure, authentication, dataset upload, and basic UI.   |
