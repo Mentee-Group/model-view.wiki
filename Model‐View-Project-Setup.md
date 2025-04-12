@@ -37,7 +37,7 @@ pnpm install
 
 ## Add Tailwind
 
-Tailwind CSS installation steps (from the [official guide](https://tailwindcss.com/docs/guides/vite)):
+Tailwind CSS installation (using version 4.0+) steps (from the [official guide](https://tailwindcss.com/docs/guides/vite)):
 
 `npm install tailwindcss @tailwindcss/vite`
 
