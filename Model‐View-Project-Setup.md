@@ -13,6 +13,32 @@
 
 # Project Creation
 
+## Create the Frontend React App
+
+Run:
+
+`pnpm create vite@latest`
+
+Prompts:
+
+Project name: (e.g. model-view-frontend)
+
+Framework: Select React
+
+Variant: TypeScript
+
+Navigate into project:
+
+```
+cd model-view-frontend
+pnpm install
+```
+
+
+## Add Tailwind
+
+## Create the Backend Python App
+
 # Project Structure
 
 ```
