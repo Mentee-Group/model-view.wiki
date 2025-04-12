@@ -48,7 +48,7 @@ model-view/
 │   ├── src/
 │   ├── index.html
 │   ├── package.json
-│   └── ...vite and typescript config files
+│   └── ...vite, typescript and other config files
 ├── backend/              # Python Flask app
 │   ├── app/
 │   │   ├── __init__.py
