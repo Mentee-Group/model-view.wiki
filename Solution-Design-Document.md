@@ -24,7 +24,8 @@ Focuses on establishing the foundational application infrastructure, implementin
 * Establish project structure and tooling.
 * Implement user authentication (sign-up, login, logout).
 * Allow users to upload datasets (CSV, JSON formats).
-* Store uploaded datasets in a database or cloud storage.
+* Store uploaded datasets locally.
+* Store uploaded dataset metadata in a database.
 * Display uploaded datasets and associated problem statements through a basic UI.
 
 ## Key Functional Requirements
