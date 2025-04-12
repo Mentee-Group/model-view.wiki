@@ -15,16 +15,12 @@ Model-View is designed to support a number of interactive, hands-on workflows. B
 
 **Dataset & Challenge Submission**
 
-Users will be able to:
-
 * Upload datasets (CSV, JSON, etc.).
 * Provide a clear problem statement (e.g., predict employee churn, classify sentiment, forecast sales).
 * Define evaluation metrics for judging model performance (accuracy, RMSE, F1-score, etc.).
 
 
 **Model Building & Submissions**
-
-Other users can:
 
 * Explore open challenges and select one to work on.
 * Download the dataset and problem definition.
