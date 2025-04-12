@@ -48,6 +48,41 @@ Focuses on establishing the foundational application infrastructure, implementin
 
 ## Implementation
 
+This phase will focus on establishing the foundational components of the platform — setting up the frontend and backend environments, enabling basic authentication, and creating a working upload system for datasets.
+
+### Tech Stack
+
+Frontend: React (with Vite for build tooling), Tailwind CSS for styling
+
+Backend: Python Flask API
+
+Database: SQLite (for initial prototyping — cloud or Postgres planned for later)
+
+File Storage: Local file system (with future move to cloud storage)
+
+### User Authentication
+
+* Use Firebase Authentication for user sign-up, login, and Google OAuth support.
+* Frontend will integrate with Firebase SDK.
+* Backend will validate authenticated requests via token verification in later phases.
+
+### Dataset Upload
+
+* UI will provide a file upload form for CSV and JSON files.
+* React will handle file selection and submit via an HTTP POST request to the Flask backend.
+* Flask will receive uploaded files using Flask-Uploads or standard request.files.
+* Files will be stored temporarily in a /datasets directory with metadata saved in SQLite.
+* Each uploaded dataset will be accompanied by a problem description via a text field.
+* Metadata (filename, uploader, timestamp, problem description) will be stored in the database.
+
+### UI Functionality
+
+* Home screen displaying list of uploaded datasets and their problem statements.
+* Simple login/signup form with email/password and Google login options.
+* Basic dataset upload form with file chooser and problem description field.
+
+
+
 # Phase 2 
 
 # Phase 3 
