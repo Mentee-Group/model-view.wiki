@@ -102,7 +102,7 @@ model-view/
 │   ├── app/
 │   │   ├── __init__.py
 │   │   ├── routes.py
-│   │   └── ...
+│   │   └── app.py
 │   ├── requirements.txt
 │   └── run.py
 ├── README.md
