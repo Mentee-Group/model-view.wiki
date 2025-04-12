@@ -116,3 +116,17 @@ model-view/
 
 
 # Running Project
+
+React Frontend:
+
+```
+cd frontend
+npm run dev
+```
+
+Python Backend:
+
+```
+cd backend
+python app.py
+```
