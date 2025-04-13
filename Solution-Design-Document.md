@@ -90,6 +90,7 @@ File Storage: Local file system (with future move to cloud storage)
 * Simple login/signup form with email/password and Google login options.
 * Basic Page-to-Page Navigation.
 * Basic dataset upload form with file chooser and problem description field.
+* Table View displaying contents of uploaded dataset.
 
 
 
