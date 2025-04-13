@@ -72,6 +72,9 @@ File Storage: Local file system (with future move to cloud storage)
 * Frontend will integrate with Firebase SDK.
 * Backend will validate authenticated requests via token verification in later phases.
 
+> [!WARNING]
+> Do not expose any Authtentication or API Keys in Git. Use an env file.
+
 ### Dataset Upload
 
 * UI will provide a file upload form for CSV and JSON files.
