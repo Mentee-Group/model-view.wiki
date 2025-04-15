@@ -36,6 +36,7 @@ cd model-view-frontend
 pnpm install
 ```
 
+_Note: This only has to be performed once. Once the package.json has the dependencies, cloning the repository and running an npm install will pull in the correct dependencies to run the project._
 
 ## Add Tailwind
 
