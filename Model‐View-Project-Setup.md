@@ -89,6 +89,13 @@ if __name__ == '__main__':
     app.run(debug=True)
 ```
 
+Python Version Requirements:
+
+```
+flask==2.3.3
+flask-cors==4.0.0
+python-dotenv==1.0.0
+```
 
 
 # Project Structure
@@ -132,5 +139,7 @@ Python Backend:
 
 ```
 cd backend
+python -m venv venv
+pip install -r requirements.txt
 python app.py
 ```
