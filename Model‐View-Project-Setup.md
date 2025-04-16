@@ -23,7 +23,7 @@ Run:
 
 Prompts:
 
-Project name: model-view-frontend
+Project name: frontend
 
 Framework: React
 
@@ -32,7 +32,7 @@ Variant: TypeScript
 Navigate into project:
 
 ```
-cd model-view-frontend
+cd frontend
 pnpm install
 ```
 
